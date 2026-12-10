@@ -43,7 +43,7 @@ cv:
       - institution: University of Louisiana at Lafayette
         area: Mathematics
         degree: PhD
-        start_date: 2017
+        start_date: 2020
         end_date: 2022
         location: Lafayette, Louisiana, USA
         highlights:
@@ -67,7 +67,7 @@ cv:
       - institution: University of North Carolina Greensboro
         area: Archaeology
         degree: BA
-        start_date: 2008
+        start_date: 2011
         end_date: 2013
         location: Greensboro, North Carolina, USA
 
@@ -218,6 +218,10 @@ cv:
         summary: "**Senior Personnel (from 2024).** Model development and parameterization of within-host viral and immune dynamics. Multi-scale infection dynamics from cells to landscapes: FMD in African buffalo. Consortium-wide project budget: $4.05M over five years; this is not an amount directly controlled by me. PIs: Brianna Beechler, Roman Biek, Hayriye Gulbudak, Erin Gorsich, Simon Gubbins, Anna Jolles, and Jan Medlock."
 
     "Research Support -- Completed":
+      - name: "Gavi, the Vaccine Alliance"
+        date: 2026
+        summary: "**Co-Investigator.** July–October 2026. Modeling the Impact of Reactive Diphtheria Vaccination in Outbreak Settings. PI: Shaun Truelove. Total award: $50K."
+
       - name: "Zuckerman Postdoctoral Scholarship"
         start_date: 2022
         end_date: 2024
@@ -294,22 +298,26 @@ cv:
       - name: Diphtheria Outbreak-Response Vaccination Modeling
         start_date: 2026
         end_date: present
-        summary: "Johns Hopkins IVAC. Lead modeler for multi-country, district-level transmission analyses comparing outbreak-response vaccination strategies across diverse diphtheria risk settings. Partner-specific policy processes and working materials remain private. Implemented with op_system, FlepiMoP2, JAX, and Diffrax."
+        summary: "Johns Hopkins IVAC, in collaboration with WHO. Lead modeler on an analysis led by Shaun Truelove that compared 84 outbreak-response vaccination strategies across multiple countries and district-level risk settings. The modeling was presented to WHO's Strategic Advisory Group of Experts on Immunization (SAGE) and informed its October 2026 recommendations on diphtheria outbreak-response vaccination. Working model materials remain private. Implemented with op_system, FlepiMoP2, JAX, and Diffrax."
+        highlights:
+          - "[IVAC account of the modeling and SAGE recommendations](https://publichealth.jhu.edu/ivac/2026/ivac-researchers-inform-global-guidance-for-diphtheria-outbreak-prevention)"
 
       - name: COVID-19 Scenario Modeling Hub
         start_date: 2025
         end_date: present
-        summary: "ACCIDDA. Led the Round 20 (2026–27) submission, including rebuilding and migrating the legacy model to op_system and FlepiMoP2, model development and calibration, scenario production, quality assurance, and hub submission. Previously contributed data wrangling and data assimilation to the Hub's health-heterogeneities scientific round."
+        summary: "ACCIDDA. Led the Round 20 (2026–27) submission, including rebuilding and migrating the legacy model to op_system and FlepiMoP2, model development and calibration, scenario production, quality assurance, and hub submission. Previously contributed data wrangling and data assimilation to the Hub's 2025 health-heterogeneities scientific round. The Hub combines team submissions into multi-model products for CDC planning and policy analysis; documented ACIP uses of earlier COVID-19 Hub rounds predate my participation."
         highlights:
           - "[COVID-19 Scenario Modeling Hub](https://covid19scenariomodelinghub.org/)"
           - "[Submission repository](https://github.com/midas-network/covid19-scenario-modeling-hub)"
+          - "[CDC account of policy and planning uses](https://www.cdc.gov/cfa-behind-the-model/php/data-research/scenario-modeling/index.html)"
 
       - name: Flu Scenario Modeling Hub
         start_date: 2024
         end_date: present
-        summary: "ACCIDDA. Lead Model Developer across the 2024/25, 2025/26, and 2026/27 seasons. Set up the ACCIDDA flu model and operational pipeline (2024/25). Work with external modeling packages informed contributions to FlepiMoP2 (2025/26). Supervising an undergraduate student on revisions to the flu model for the 2026/27 round."
+        summary: "ACCIDDA. Lead Model Developer across the 2024/25, 2025/26, and 2026/27 seasons. Set up the ACCIDDA flu model and operational pipeline (2024/25), led the team's 2025/26 revisions, and supervised an undergraduate student on the 2026/27 submission. ACCIDDA projections are one input to the Hub's multi-model products; CDC incorporated the 2025/26 Hub results into its respiratory-season outlook, including the estimated proportion of influenza hospitalizations preventable through vaccination."
         highlights:
           - "[Submission repository](https://github.com/midas-network/flu-scenario-modeling-hub)"
+          - "[CDC 2025–26 respiratory-season outlook update](https://www.cdc.gov/cfa-qualitative-assessments/php/data-research/season-outlook25-26-dec-update.html)"
 
       - name: Hib Vaccination Modeling
         start_date: 2026
@@ -355,6 +363,10 @@ cv:
         summary: "Gresham Lab, New York University; Obolski Lab, Tel Aviv University"
 
     Selected Conference Presentations:
+      - name: "Robust parameterization of a viral--immune kinetics model for sequential dengue virus (DENV) infections with antibody-dependent enhancement (ADE)"
+        date: 2026-12
+        summary: "VIII Jornadas Ecuatorianas de Matemática (JEM) and IX Escuela de Verano de Matemática (EVEMAT), ESPOL, Guayaquil, Ecuador (December 15–16, 2026); online oral presentation (accepted) in the session Data Innovation in Mathematical and Computational Modeling for Public Health. Joint work with Hayriye Gulbudak."
+
       - name: "Decision-Support Modeling for One Health Pathogens: Using Mechanistic Models for Surveillance and Forecast Design"
         date: 2026
         summary: "Society for Mathematical Biology Annual Meeting, Graz, Austria; mini-symposium talk"

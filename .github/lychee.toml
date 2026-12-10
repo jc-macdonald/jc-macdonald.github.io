@@ -9,7 +9,7 @@ user_agent = "Mozilla/5.0 (compatible; research-site-link-checker)"
 # These publishers reject automated landing-page requests (403). Check each
 # exact DOI's registration instead; new/misspelled DOIs still fail normally.
 remap = [
-  '^https://doi\.org/(10\.1086/730703|10\.1098/rsos\.210227|10\.1093/oxfordjournals\.molbev\.a004030|10\.1115/1\.1436090)$ https://api.crossref.org/works/$1',
+  '^https://doi\.org/(10\.1086/730703|10\.1101/2023\.08\.29\.555313|10\.1098/rsos\.210227|10\.1093/oxfordjournals\.molbev\.a004030|10\.1115/1\.1436090)$ https://api.crossref.org/works/$1',
 ]
 # Exact profile/landing pages require authentication or block automated clients.
 # Review manually when changing these targets; never exempt entire hosts.
@@ -22,6 +22,11 @@ exclude = [
   # CDC serves this verified canonical landing page but rejects Lychee (403).
   # Manually checked against CDC's live page on 2026-10-19.
   '^https://www\.cdc\.gov/forecast-outbreak-analytics/index\.html$',
+  # Verified live on 2026-12-10 (IVAC story of 28 Oct 2026; CDC CFA pages of
+  # 19 Aug 2025 and 19 Dec 2025); both hosts return 403 to GitHub-hosted runners.
+  '^https://publichealth\.jhu\.edu/ivac/2026/ivac-researchers-inform-global-guidance-for-diphtheria-outbreak-prevention/?$',
+  '^https://www\.cdc\.gov/cfa-behind-the-model/php/data-research/scenario-modeling/index\.html$',
+  '^https://www\.cdc\.gov/cfa-qualitative-assessments/php/data-research/season-outlook25-26-dec-update\.html$',
   '^https://www\.researchgate\.net/profile/Joshua_Macdonald4/?$',
   '^https://scholar\.google\.com/citations\?user=VxTPRq8AAAAJ$',
   '^https://www\.linkedin\.com/in/j-caleb-macdonald-674840a2/?$',

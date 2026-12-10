@@ -6,12 +6,12 @@ permalink: /operational-modeling/
 description: My contributions to infectious disease scenario projections, vaccination studies and the software used to run them.
 nav: true
 nav_order: 3
-last_modified_at: 2026-11-04
+last_modified_at: 2026-12-10
 ---
 
 ## Scenario Modeling Hubs
 
-Multi-model scenario projections produced by the Scenario Modeling Hubs contribute evidence used by the [CDC Center for Forecasting and Outbreak Analytics (CFA)](https://www.cdc.gov/forecast-outbreak-analytics/index.html) and public-health partners for planning, preparedness, and evaluation.
+Scenario Modeling Hubs combine submissions from multiple teams into ensemble analyses. The [CDC Center for Forecasting and Outbreak Analytics](https://www.cdc.gov/cfa-behind-the-model/php/data-research/scenario-modeling/index.html) uses Hub results for planning, preparedness, and policy analysis. Earlier COVID-19 Hub rounds informed ACIP vaccination deliberations, including recommendations on bivalent boosters. Those rounds predate my participation; they establish the pathway from Hub ensembles to decisions, not the impact of one of my submissions.
 
 At the Atlantic Coast Center for Infectious Disease Dynamics and Analytics (ACCIDDA), I develop and maintain operational models for the Flu and COVID-19 Scenario Modeling Hubs and contribute to the computational infrastructure that supports multi-round scenario projections.
 
@@ -25,6 +25,8 @@ Lead model developer for ACCIDDA's influenza scenario projections.
 
 This work also examines which quantities population surveillance can determine
 and how assumptions affect the interpretation of scenario projections.
+
+ACCIDDA is one contributing team, not the Hub ensemble. CDC incorporated the 2025/26 Flu Hub results into its [respiratory-season outlook update](https://www.cdc.gov/cfa-qualitative-assessments/php/data-research/season-outlook25-26-dec-update.html), including an ensemble estimate of influenza hospitalizations preventable through vaccination.
 
 <figure>
   <img src="/assets/img/research/operational/flu_scenario_projections.svg" alt="Two panels. Panel a shows projected weekly influenza hospitalizations in the United States over 43 weeks from August 2025 under three vaccination scenarios, with the no-vaccination scenario highest. Panel b shows box plots of season hospitalizations averted relative to no vaccination under usual and low coverage; both are positive, and usual coverage averts more. Details follow." width="720" height="317" loading="lazy">
@@ -52,7 +54,7 @@ I provide technical supervision for PhD students implementing an age- and immune
 
 ### Diphtheria outbreak vaccination
 
-I lead modeling analyses of outbreak-response vaccination strategies, including the interaction between surveillance, immunity and campaign timing. The working repository and partner-specific policy process remain private while the analysis matures.
+I was lead modeler on IVAC's analysis of outbreak-response vaccination strategies, including the interaction between surveillance, immunity and campaign timing. The team compared 84 strategies across multiple countries and district-level risk settings. Shaun Truelove led the study and presented the results to WHO's Strategic Advisory Group of Experts on Immunization (SAGE); the modeling informed SAGE's October 2026 recommendations on diphtheria outbreak-response vaccination. [IVAC describes the analysis and recommendations](https://publichealth.jhu.edu/ivac/2026/ivac-researchers-inform-global-guidance-for-diphtheria-outbreak-prevention). The working model materials remain private.
 
 ---
 

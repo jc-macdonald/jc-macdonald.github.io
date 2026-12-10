@@ -45,7 +45,7 @@
       "ref": "main",
       "pyproject_path": "pyproject.toml",
       "visibility": "Public",
-      "docs_url": "https://accidda.github.io/op_infer/capabilities/",
+      "docs_url": "https://accidda.github.io/op_infer/dev/capabilities/",
       "unreleased_label": "unreleased on PyPI"
     },
     "pp_eigentest": {
