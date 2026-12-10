@@ -19,9 +19,12 @@ At the Atlantic Coast Center for Infectious Disease Dynamics and Analytics (ACCI
 
 Lead model developer for ACCIDDA's influenza scenario projections.
 
-- **2026/27 operational round.** Supervising an undergraduate student on revisions to the ACCIDDA flu model.
+- **2026/27 operational round.** Lead model development and calibration, including checks of inference and predictions, and supervise an undergraduate collaborator on model revisions.
 - **2025/26 operational round.** Led revisions to the ACCIDDA flu model.
 - **2024/25 operational round.** Initial model development and pipeline integration.
+
+This work also examines which quantities population surveillance can determine
+and how assumptions affect the interpretation of scenario projections.
 
 ACCIDDA is one contributing team, not the Hub ensemble. CDC incorporated the 2025/26 Flu Hub results into its [respiratory-season outlook update](https://www.cdc.gov/cfa-qualitative-assessments/php/data-research/season-outlook25-26-dec-update.html), including an ensemble estimate of influenza hospitalizations preventable through vaccination.
 
