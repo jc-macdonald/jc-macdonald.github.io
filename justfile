@@ -1,7 +1,7 @@
 set shell := ["bash", "-uc"]
 
 # Ruby version matching CI (deploy.yml)
-ruby_version := "3.3.5"
+ruby_version := "3.3"
 
 help:
 	@just --list

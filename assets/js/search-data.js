@@ -67,7 +67,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Academic curriculum vitae. Last substantively reviewed 9 November 2026.",
+          description: "Academic curriculum vitae. Last substantively reviewed 10 December 2026.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
