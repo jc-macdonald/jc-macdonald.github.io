@@ -22,6 +22,11 @@ exclude = [
   # CDC serves this verified canonical landing page but rejects Lychee (403).
   # Manually checked against CDC's live page on 2026-10-19.
   '^https://www\.cdc\.gov/forecast-outbreak-analytics/index\.html$',
+  # Verified live on 2026-12-10 (IVAC story of 28 Oct 2026; CDC CFA pages of
+  # 19 Aug 2025 and 19 Dec 2025); both hosts return 403 to GitHub-hosted runners.
+  '^https://publichealth\.jhu\.edu/ivac/2026/ivac-researchers-inform-global-guidance-for-diphtheria-outbreak-prevention/?$',
+  '^https://www\.cdc\.gov/cfa-behind-the-model/php/data-research/scenario-modeling/index\.html$',
+  '^https://www\.cdc\.gov/cfa-qualitative-assessments/php/data-research/season-outlook25-26-dec-update\.html$',
   '^https://www\.researchgate\.net/profile/Joshua_Macdonald4/?$',
   '^https://scholar\.google\.com/citations\?user=VxTPRq8AAAAJ$',
   '^https://www\.linkedin\.com/in/j-caleb-macdonald-674840a2/?$',
